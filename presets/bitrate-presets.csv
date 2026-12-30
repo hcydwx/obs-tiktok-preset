@@ -1,0 +1,6 @@
+﻿id,scene,resolution,fps,video_kbps,audio_kbps,keyint_sec,encoder,preset,min_uplink_mbps,note
+720p30-low,低带宽兜底,1280x720,30,3000,128,2,x264,veryfast,5,上行不稳定或热点应急
+1080p30-std,单机带货（推荐起点）,1920x1080,30,4500,128,2,nvenc,p5,8,画质与带宽平衡点
+1080p30-hq,单机带货高端位,1920x1080,30,6000,160,2,nvenc,p6,9,细节多的品类（美妆/珠宝）
+1080p60-smooth,高帧率直播,1920x1080,60,7000,160,2,nvenc,p6,12,动作类/游戏类
+4k30,4K 直播,3840x2160,30,18000,192,2,nvenc_hevc,p6,30,需独享高带宽
